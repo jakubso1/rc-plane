@@ -1,0 +1,24 @@
+# Zephyr- og CMake-bygging
+build/
+build-*/
+twister-out*/
+cmake-build-*/
+
+# CLion
+.idea/
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Windows og macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Loggfiler fra flyturer og tester
+*.log
