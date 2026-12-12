@@ -1,0 +1,10 @@
+Activate python virtual environment:
+~\zephyr-workspace\.venv\Scripts\Activate.ps1
+
+For flashing:
+1. change to program directory
+2. west flash
+
+On setup or overlay change:
+1. change to program directory
+2. west build -p -b disco_l475_iot1 --no-sysbuild
