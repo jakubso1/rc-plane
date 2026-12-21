@@ -1,39 +1,39 @@
-Category,Item,Qty,Status,Unit price (NOK),Total (NOK),Supplier,Notes
-Radio,Spektrum DX7 transmitter (DSM2),1,owned,,,,7 channels
-Radio,Spektrum AR6200 receiver with DSM2 satellite,1,received,224.75,224.75,Happiness Model Store,AR6200 used for binding
-Radio,DSM2 satellite receiver 8CH JST-ZH,1,received,110.32,110.32,Happiness Model Store,Spare
-Flight control,ST B-L475E-IOT01A Discovery (STM32L475 + LSM6DSL),1,owned,,,,Development flight controller
-Flight control,Matek H743-WING V3,1,planned,,,,Final flight controller
-Propulsion,EMAX ECO II 2807 1300KV,5,ordered,139.39,696.93,Best Servoking Store,4 + 1 spare
-Propulsion,Gemfan Flash 7042 2-blade propeller (2 pairs per pack),3,ordered,40.61,121.83,HawkSpeed Store,Black
-Propulsion,M5 flange nyloc nut DIN6926 (20 pcs),1,ordered,29.04,29.04,ScrewMax Supply Store,Prop nuts
-Propulsion,LANRC 45A BLHeli_S ESC 2-6S,4,ordered,78.05,312.21,SkyRC Hobby Shop Store,One per motor
-Propulsion,Low ESR capacitor 35V 470uF (10 pcs),1,ordered,18.82,18.82,Quality supplier Store,One per ESC
-Servos,DSPOWER DS-S007M 21 g metal gear digital servo,6,ordered,72.11,432.66,Dspower Online Store,Tilt servos: 4 + 2 spare
-Servos,EMAX ES08MD II metal gear digital servo,4,received,86.25,345.00,Best Servoking Store,Elevons: 2 + 2 spare
-Servos,MG90S metal gear servo,2,received,19.38,38.75,Kevixun Store,Bench testing
-Power,Matek PDB-XT60 with 5V/12V BEC,1,ordered,42.12,42.12,SkyTech Models Store,3-4S
-Power,UBEC 5V 5A,2,ordered,37.53,75.05,Ultra FPV Store,Servo power
-Power,XT60 male/female with 10 cm 14AWG wire (3 pairs),1,ordered,48.13,48.13,Shunjin Electronic Technology Store,
-Power,LiPo battery 4S 2200 mAh XT60,1,planned,,,,Flight battery
-Power,LiPo battery 3S 1500 mAh 20C (JST),1,owned,,,,Bench tests only
-Navigation,BZ-251 GPS (M10 + QMC5883 compass),1,received,86.56,86.56,FPV Gear Hub Store,
-Telemetry,Heltec WiFi LoRa 32 V3 868 MHz,1,received,168.63,168.63,IOT Sense Store,Ground station
-Telemetry,DX-LR30 900M22SP (SX1262) LoRa module,1,received,60.75,60.75,ZC Technology Store,On the aircraft
-Telemetry,868 MHz SMA antenna,2,received,15.08,30.16,XYANT Wireless,
-FPV,Analog 5.8 GHz camera + VTX + screen,1,planned,,,,
-Test tools,24 MHz 8-channel logic analyser,1,received,54.14,54.14,PENGHEKEJI,
-Test tools,CP2102 USB-UART adapter,1,received,23.16,23.16,Estardyn Choice Store,
-Test tools,Readytosky digital servo tester,1,received,24.21,24.21,Readytosky Official,
-Test tools,JHEMCU Amass smoke stopper 1-6S,1,ordered,44.02,44.02,Sky Rider Store,
-Test tools,BBX1-8S LiPo voltage checker with case,1,ordered,27.09,27.09,YX Electronic Components Store,
-Test tools,Turnigy Accucel-6 charger,1,owned,,,,
-Test tools,RC flight simulator USB cable,1,received,61.25,61.25,UAngel1988 Hobbymodel Factory Store,PicaSim
-Prototyping,4x AA battery holder with switch,1,received,23.90,23.90,JKEE Store,
-Prototyping,Resistor kit (600 pcs),1,received,46.84,46.84,UMLIFE Store,
-Prototyping,Breadboards (830 + 400),1,received,41.70,41.70,KaiHang Electron,
-Tools,Artillery Sidewinder X4 Plus 3D printer,1,owned,,,,
-Tools,Soldering iron and multimeter,1,owned,,,,
-Consumables,JST-ZH 1.5 mm 3P cables (10 pcs),1,received,9.14,9.14,Shop1104035247,Not counted in total
-Consumables,JST-SH 1.0 mm 6P cables (10 sets),1,received,28.63,28.63,E-Simpo Store,Not counted in total
-Consumables,JST-GH 1.25 mm 6P cables (10 sets),1,received,34.31,34.31,E-Simpo Store,Not counted in total
+Category,Item,Qty,Status,Unit price (NOK),Total (NOK),Notes
+Radio,Spektrum DX7 transmitter (DSM2),1,owned,,,7 channels
+Radio,Spektrum AR6200 receiver with DSM2 satellite,1,received,224.75,224.75,AR6200 used for binding
+Radio,DSM2 satellite receiver 8CH JST-ZH,1,received,110.32,110.32,Spare
+Flight control,ST B-L475E-IOT01A Discovery (STM32L475 + LSM6DSL),1,owned,,,Development flight controller
+Flight control,Matek H743-WING V3,1,planned,,,Final flight controller
+Propulsion,EMAX ECO II 2807 1300KV,5,ordered,139.39,696.93,4 + 1 spare
+Propulsion,Gemfan Flash 7042 2-blade propeller (2 pairs per pack),3,ordered,40.61,121.83,Black
+Propulsion,M5 flange nyloc nut DIN6926 (20 pcs),1,ordered,29.04,29.04,Prop nuts
+Propulsion,LANRC 45A BLHeli_S ESC 2-6S,4,ordered,78.05,312.21,One per motor
+Propulsion,Low ESR capacitor 35V 470uF (10 pcs),1,ordered,18.82,18.82,One per ESC
+Servos,DSPOWER DS-S007M 21 g metal gear digital servo,6,ordered,72.11,432.66,Tilt servos: 4 + 2 spare
+Servos,EMAX ES08MD II metal gear digital servo,4,received,86.25,345.00,Elevons: 2 + 2 spare
+Servos,MG90S metal gear servo,2,received,19.38,38.75,Bench testing
+Power,Matek PDB-XT60 with 5V/12V BEC,1,ordered,42.12,42.12,3-4S
+Power,UBEC 5V 5A,2,ordered,37.53,75.05,Servo power
+Power,XT60 male/female with 10 cm 14AWG wire (3 pairs),1,ordered,48.13,48.13,
+Power,LiPo battery 4S 2200 mAh XT60,1,planned,,,Flight battery
+Power,LiPo battery 3S 1500 mAh 20C (JST),1,owned,,,Bench tests only
+Navigation,BZ-251 GPS (M10 + QMC5883 compass),1,received,86.56,86.56,
+Telemetry,Heltec WiFi LoRa 32 V3 868 MHz,1,received,168.63,168.63,Ground station
+Telemetry,DX-LR30 900M22SP (SX1262) LoRa module,1,received,60.75,60.75,On the aircraft
+Telemetry,868 MHz SMA antenna,2,received,15.08,30.16,
+FPV,Analog 5.8 GHz camera + VTX + screen,1,planned,,,
+Test tools,24 MHz 8-channel logic analyser,1,received,54.14,54.14,
+Test tools,CP2102 USB-UART adapter,1,received,23.16,23.16,
+Test tools,Readytosky digital servo tester,1,received,24.21,24.21,
+Test tools,JHEMCU Amass smoke stopper 1-6S,1,ordered,44.02,44.02,
+Test tools,BBX1-8S LiPo voltage checker with case,1,ordered,27.09,27.09,
+Test tools,Turnigy Accucel-6 charger,1,owned,,,
+Test tools,RC flight simulator USB cable,1,received,61.25,61.25,PicaSim
+Prototyping,4x AA battery holder with switch,1,received,23.90,23.90,
+Prototyping,Resistor kit (600 pcs),1,received,46.84,46.84,
+Prototyping,Breadboards (830 + 400),1,received,41.70,41.70,
+Tools,Artillery Sidewinder X4 Plus 3D printer,1,owned,,,
+Tools,Soldering iron and multimeter,1,owned,,,
+Consumables,JST-ZH 1.5 mm 3P cables (10 pcs),1,received,9.14,9.14,Not counted in total
+Consumables,JST-SH 1.0 mm 6P cables (10 sets),1,received,28.63,28.63,Not counted in total
+Consumables,JST-GH 1.25 mm 6P cables (10 sets),1,received,34.31,34.31,Not counted in total
