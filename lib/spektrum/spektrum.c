@@ -3,7 +3,7 @@
 #include <zephyr/sys/util.h>
 #include <zephyr/irq.h>
 
-#include "spektrum.h"
+#include <spektrum/spektrum.h>
 
 // Silence longer than this means a new frame starts.
 // At 115200 baud one byte (10 bits) takes ~0.09 ms, so a 16-byte frame takes ~1.4 ms.

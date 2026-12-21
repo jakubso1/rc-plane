@@ -3,7 +3,7 @@
 #include <zephyr/drivers/uart.h>
 #include <zephyr/drivers/pwm.h>
 #include <zephyr/sys/printk.h>
-#include "spektrum.h"
+#include <spektrum/spektrum.h>
 
 #define LOOP_PERIOD_MS 10
 #define PRINT_EVERY 10

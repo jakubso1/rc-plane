@@ -1,0 +1,10 @@
+config SPEKTRUM
+	bool "Spektrum satellite receiver decoder"
+
+config SPEKTRUM_11BIT
+	bool "Decode Spektrum frames as 11-bit"
+	depends on SPEKTRUM
+	help
+	  Enable for newer receivers that send 11-bit channel values
+	  (system byte 0x12, 0xA2 or 0xB2). Old DSM2 receivers, like the
+	  one paired with a DX7, send 10-bit.

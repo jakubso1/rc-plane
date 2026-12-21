@@ -1,0 +1,4 @@
+name: rc_plane
+build:
+  cmake: .
+  kconfig: Kconfig
