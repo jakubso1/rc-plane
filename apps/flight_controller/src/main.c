@@ -3,7 +3,9 @@
 #include <zephyr/drivers/uart.h>
 #include <zephyr/drivers/pwm.h>
 #include <zephyr/sys/printk.h>
+
 #include <spektrum/spektrum.h>
+#include <imu/imu.h>
 
 #define LOOP_PERIOD_MS 10
 #define PRINT_EVERY 10
@@ -47,6 +49,17 @@ int main(void)
         return 0;
     }
 
+    if (imu_init() != 0) {
+        printk("IMU not ready\n");
+        return 0;
+    }
+
+    printk("Calibrating gyro, keep the board still...\n");
+    if (imu_calibrate() != 0) {
+        printk("Gyro calibration failed\n");
+        return 0;
+    }
+
     servo_set_us(SERVO_MID_US);
 
     uart_irq_callback_user_data_set(rc_uart, rc_uart_isr, NULL);
@@ -57,23 +70,13 @@ int main(void)
     uint32_t count = 0;
 
     while (1) {
-        struct spektrum_state rc;
-        spektrum_get(&rc);
-
-        bool link_ok = rc.frames > 0 && (k_uptime_get_32() - rc.last_frame_ms) < FAILSAFE_MS;
-
-        // Aileron stick drives the servo, centre it if the link is lost
-        servo_set_us(link_ok ? rc.us[SPEKTRUM_CH_AILERON] : SERVO_MID_US);
+        struct imu_sample s;
+        imu_read(&s);
 
         if (++count % PRINT_EVERY == 0) {
-            printk("%s sys=0x%02x thr=%4u ail=%4u ele=%4u rud=%4u gear=%4u aux1=%4u aux2=%4u\n",
-                   link_ok ? "LINK   " : "NO LINK", rc.system,
-                   rc.us[SPEKTRUM_CH_THROTTLE], rc.us[SPEKTRUM_CH_AILERON],
-                   rc.us[SPEKTRUM_CH_ELEVATOR], rc.us[SPEKTRUM_CH_RUDDER],
-                   rc.us[SPEKTRUM_CH_GEAR], rc.us[SPEKTRUM_CH_AUX1],
-                   rc.us[SPEKTRUM_CH_AUX2]);
+            printk("gyro deg/s  x=%5d  y=%5d  z=%5d\n",
+                   (int)s.gyro_dps[0], (int)s.gyro_dps[1], (int)s.gyro_dps[2]);
         }
-        k_msleep(LOOP_PERIOD_MS);
     }
     return 0;
 }
